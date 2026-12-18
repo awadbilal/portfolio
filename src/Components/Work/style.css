@@ -3,9 +3,14 @@
   justify-content: center;
 }
 .workCard img,
-.singlePage img {
+.singlePage img,
+.singlePage .demoVideo {
   max-width: inherit;
   width: 100%;
+}
+.singlePage .demoVideo {
+  display: block;
+  height: auto;
 }
 .workCard h2 {
   font-style: normal;

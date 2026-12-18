@@ -1,0 +1,89 @@
+/* Experience Card */
+.experienceCard {
+  justify-content: center;
+}
+.experienceCard .logoTile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  max-width: 10rem;
+  padding: 1.25rem;
+  background-color: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-radius: 1rem;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.experienceCard .logoTile.dark {
+  background-color: #142850;
+  border-color: #142850;
+}
+.experienceCard .logoTile:hover {
+  box-shadow: 0 0.5rem 1.5rem rgba(33, 36, 61, 0.12);
+  transform: translateY(-2px);
+}
+.experienceCard .logoTile img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.experienceCard .role {
+  margin-bottom: 0;
+}
+.experienceCard h6 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 0.5rem;
+}
+.experienceCard .date {
+  font-style: normal;
+  font-weight: 900;
+  color: #FFFFFF;
+  background-color: #142850;
+  padding: 0.2rem 1rem 0.15rem 1rem;
+  margin-right: 1.5rem;
+  border-radius: 1rem;
+  white-space: nowrap;
+}
+.experienceCard .company {
+  font-style: normal;
+  font-weight: normal;
+  color: #8695A4;
+}
+.experienceCard .points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.experienceCard .points li {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+  line-height: 1.5rem;
+}
+.experienceCard .points .bullet {
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+  color: #FF6464;
+}
+.experienceCard .points strong {
+  color: #21243D;
+  font-weight: 700;
+}
+.experienceCard .toggle {
+  margin-top: 0.25rem;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #00A8CC;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.experienceCard .toggle:hover {
+  text-decoration: underline;
+}
+.experienceCard .cardEndLine {
+  width: 98%;
+  border: 1px solid #E0E0E0;
+}

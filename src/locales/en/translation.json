@@ -3,13 +3,14 @@
     "name": "Bilal Avvad",
     "home": "Home",
     "works": "Works",
+    "experience": "Experience",
     "education": "Education",
     "contact": "Contact"
   },
   "home": {
     "name": "Hi, I am Bilal",
-    "title": "Front-End Web Developer",
-    "cover": "I'm a Front-end web developer passionate about web development and the creativity that comes out of it, interested in continuous self-developing, looking forward to improve my skills and expanding my knowledge. With enough knowledge, i am hoping that one day i will become a Cyber-security engineer.",
+    "title": "Senior Front-End Team Lead",
+    "cover": "I'm a Senior Front-End Team Lead with 5+ years in web and mobile development across fintech, e-commerce, and super-app platforms. At UPayments I lead a team of 4 and oversee 6 production applications used by thousands of active merchants, cutting production incidents by 75%+ and improving application performance by 30%+. I work hands-on with Next.js, React.js, React Native, and TypeScript, and I also bring fullstack and AI chatbot experience with Node.js, Python, and LangChain.",
     "downloadRes": "Download Resume",
     "skills": "Skills & Knowledge",
     "view": "View all",
@@ -21,6 +22,11 @@
     "functionalities": "Desired Functionalities",
     "technologies": "Technologies & Methods"
   },
+  "experience": {
+    "header": "Work Experience",
+    "more": "Show all {{count}} points",
+    "less": "Show less"
+  },
   "education": {
     "header": "Education",
     "completed": "Courses Completed"
@@ -28,24 +34,12 @@
   "contact": {
     "header": "Contact",
     "name": "Bilal Avvad",
-    "mail": "awadbilal99@gmail.com",
+    "phoneKw": "+965 9971 7312",
     "phone": "+90 531 581 50 31",
     "whatsapp": "WhatsApp",
     "linkedin": "Linkedin",
     "github": "Github",
     "instagram": "@AwadBilal"
-  },
-  "form": {
-    "name": "Name Surname",
-    "nameph": "e.g. Bilal Avvad",
-    "email": "E-mail / G-mail",
-    "emailph": "e.g. awadbilal99@gmail.com",
-    "number": "Phone Number",
-    "numberph": "e.g. +905315815031",
-    "numberctrl": "Please be noted that you number will not be shared with anyone else.",
-    "message": "Message",
-    "messageph": "e.g. Hello, i have a job opportunity, may we schedule a meeting?",
-    "send": "Send Message"
   },
   "copyright": "Copyright ©2022 All rights reserved"
 }

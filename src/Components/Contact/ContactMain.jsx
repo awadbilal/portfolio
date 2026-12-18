@@ -1,7 +1,6 @@
 import React from "react";
 import { Col, Container, Row } from "react-bootstrap";
 import { useTranslation } from "react-i18next";
-import ContactForm from "./ContactForm";
 import Socials from "./Socials";
 import "./style.css";
 
@@ -20,12 +19,10 @@ function ContactMain() {
           {t("contact.name")}
         </h2>
       </Row>
-      <Row className="row-eq-height" data-aos="fade-up">
-        <Col xs={12} sm={12} md={6} lg={6}>
+      {/* One centered column: the contact list sits under the name above */}
+      <Row className="justify-content-center pb-4" data-aos="fade-up">
+        <Col xs={12} md="auto">
           <Socials />
-        </Col>
-        <Col xs={12} sm={12} md={6} lg={6}>
-          <ContactForm />
         </Col>
       </Row>
     </Container>

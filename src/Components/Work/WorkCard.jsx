@@ -2,13 +2,14 @@ import React from "react";
 import { Row, Col } from "react-bootstrap";
 import { BsArrowRightShort } from "react-icons/bs";
 import { Link } from "react-router-dom";
+import { slugify } from "../../utils/slug";
 import "./style.css";
 
 function WorkCard({ info }) {
   return (
     <Row className="row-eq-height workCard" data-aos="fade-up">
       <Col xs={12} sm={12} md={4} lg={4}>
-        <img src={info.image} alt={info.title} />
+        <img src={info.image} alt={info.title} loading="lazy" />
       </Col>
       <Col xs={12} sm={12} md={8} lg={8}>
         <Row className="title row-eq-height align-items-center pb-1" md={12}>
@@ -19,7 +20,7 @@ function WorkCard({ info }) {
           </Col>
           <Col xs={3} sm={3} md={3} lg={3}>
             <p data-aos="fadeRight" data-aos-delay="50">
-              <Link to={`/${info.title.replace(/\s/g, "").toLowerCase()}`}>
+              <Link to={`/${slugify(info.title)}`} aria-label={info.title}>
                 <BsArrowRightShort
                   size="3rem"
                   style={{

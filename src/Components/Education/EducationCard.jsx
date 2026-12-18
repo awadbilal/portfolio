@@ -2,6 +2,7 @@ import React from "react";
 import { Row, Col } from "react-bootstrap";
 import { BsArrowRightShort } from "react-icons/bs";
 import { Link } from "react-router-dom";
+import { slugify } from "../../utils/slug";
 import "./style.css";
 
 function EducationCard({ info }) {
@@ -19,7 +20,7 @@ function EducationCard({ info }) {
           </Col>
           <Col xs={3} sm={3} md={3} lg={3}>
             <p data-aos="fadeRight" data-aos-delay="50">
-              <Link to={`/${info.title.replace(/\s/g, "").toLowerCase()}`}>
+              <Link to={`/${slugify(info.title)}`} aria-label={info.title}>
                 <BsArrowRightShort
                   size="3rem"
                   style={{

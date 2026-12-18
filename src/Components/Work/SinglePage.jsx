@@ -77,9 +77,21 @@ function SinglePage({ info }) {
           );
         })}
       </Row>
-      {info.gif && (
+      {info.video && (
         <Row>
-          <img data-aos='fade-up' src={info.gif} alt={info.title} />
+          {/* MP4 instead of GIF: the same recording at a fraction of the size */}
+          <video
+            data-aos='fade-up'
+            className='demoVideo'
+            src={info.video}
+            poster={info.image}
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload='metadata'
+            aria-label={`${info.title} demo`}
+          />
         </Row>
       )}
 
@@ -100,8 +112,9 @@ function SinglePage({ info }) {
                 <img
                   data-aos='fade-up'
                   src={item}
-                  alt={item}
+                  alt={`${info.title} screenshot ${i + 1}`}
                   className='borderImg'
+                  loading='lazy'
                 />
               </Col>
             );

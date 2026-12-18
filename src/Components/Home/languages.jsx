@@ -1,111 +1,53 @@
-const languages = [
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" className="icon" alt="React" />,
-    title: "React"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" className="icon" alt="JavaScript" />,
-    title: "JavaScript"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" className="icon" alt="HTML5" />,
-    title: "HTML5"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" className="icon" alt="CSS3" />,
-    title: "CSS3"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" className="icon" alt="Firebase" />,
-    title: "Firebase"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" className="icon" alt="Bootstrap" />,
-    title: "Bootstrap"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" className="icon" alt="MaterialUi" />,
-    title: "MaterialUi"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" className="icon" alt="Wordpress" />,
-    title: "Wordpress"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/woocommerce/woocommerce-original.svg" className="icon" alt="WooCommerce" />,
-    title: "WooCommerce"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" className="icon" alt="Figma" />,
-    title: "Figma"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" className="icon" alt="Redux" />,
-    title: "Redux"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" className="icon" alt="TypeScript" />,
-    title: "TypeScript"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" className="icon" alt="SASS" />,
-    title: "SASS"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" className="icon" alt="Github" />,
-    title: "Github"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" className="icon" alt="Git" />,
-    title: "Git"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original.svg" className="icon" alt="Bitbucket" />,
-    title: "Bitbucket"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" className="icon" alt="Jira" />,
-    title: "Jira"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" className="icon" alt="MS Azure" />,
-    title: "MS Azure"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" className="icon" alt="Slack" />,
-    title: "Slack"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" className="icon" alt="VS" />,
-    title: "VisualStudio"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" className="icon" alt="VSCode" />,
-    title: "VsCode"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original.svg" className="icon" alt="Magento" />,
-    title: "Magento"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" className="icon" alt="Ubuntu" />,
-    title: "Ubuntu"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" className="icon" alt="npm" />,
-    title: "npm"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg" className="icon" alt="yarn" />,
-    title: "yarn"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" className="icon" alt="C++" />,
-    title: "C++"
-  },
-  {
-    icon: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" className="icon" alt="Java" />,
-    title: "Java"
-  }
-];
-export default languages;
+// Skills shown on the home page. The first 8 are visible before "View all",
+// so keep the current core stack at the top.
+const devicon = (path) => `https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${path}`;
+const simpleIcon = (slug) => `https://cdn.simpleicons.org/${slug}`;
+
+const skills = [
+  { title: "Next.js", src: devicon("nextjs/nextjs-original.svg") },
+  { title: "React", src: devicon("react/react-original.svg") },
+  { title: "React Native", src: devicon("reactnative/reactnative-original.svg") },
+  { title: "TypeScript", src: devicon("typescript/typescript-original.svg") },
+  { title: "JavaScript", src: devicon("javascript/javascript-original.svg") },
+  { title: "Node.js", src: devicon("nodejs/nodejs-original.svg") },
+  { title: "Python", src: devicon("python/python-original.svg") },
+  { title: "Tailwind CSS", src: devicon("tailwindcss/tailwindcss-original.svg") },
+  { title: "NestJS", src: devicon("nestjs/nestjs-original.svg") },
+  { title: "LangChain", src: simpleIcon("langchain") },
+  { title: "Hugging Face", src: devicon("huggingface/huggingface-original.svg") },
+  { title: "Ant Design", src: devicon("antdesign/antdesign-original.svg") },
+  { title: "MaterialUi", src: devicon("materialui/materialui-original.svg") },
+  { title: "HTML5", src: devicon("html5/html5-original.svg") },
+  { title: "CSS3", src: devicon("css3/css3-original.svg") },
+  { title: "SASS", src: devicon("sass/sass-original.svg") },
+  { title: "Bootstrap", src: devicon("bootstrap/bootstrap-plain.svg") },
+  { title: "Redux", src: devicon("redux/redux-original.svg") },
+  { title: "Firebase", src: devicon("firebase/firebase-plain.svg") },
+  { title: "Clerk", src: simpleIcon("clerk") },
+  { title: "Swagger", src: devicon("swagger/swagger-original.svg") },
+  { title: "ESLint", src: devicon("eslint/eslint-original.svg") },
+  { title: "Git", src: devicon("git/git-original.svg") },
+  { title: "Github", src: devicon("github/github-original.svg") },
+  { title: "GitLab", src: devicon("gitlab/gitlab-original.svg") },
+  { title: "Bitbucket", src: devicon("bitbucket/bitbucket-original.svg") },
+  { title: "Jira", src: devicon("jira/jira-original.svg") },
+  { title: "MS Azure", src: devicon("azure/azure-original.svg") },
+  { title: "Figma", src: devicon("figma/figma-original.svg") },
+  { title: "Adobe XD", src: devicon("xd/xd-original.svg") },
+  { title: "Slack", src: devicon("slack/slack-original.svg") },
+  { title: "VisualStudio", src: devicon("visualstudio/visualstudio-plain.svg") },
+  { title: "VsCode", src: devicon("vscode/vscode-original.svg") },
+  { title: "Wordpress", src: devicon("wordpress/wordpress-plain.svg") },
+  { title: "WooCommerce", src: devicon("woocommerce/woocommerce-original.svg") },
+  { title: "Magento", src: devicon("magento/magento-original.svg") },
+  { title: "Ubuntu", src: devicon("ubuntu/ubuntu-plain.svg") },
+  { title: "npm", src: devicon("npm/npm-original-wordmark.svg") },
+  { title: "yarn", src: devicon("yarn/yarn-original.svg") },
+  { title: "C++", src: devicon("cplusplus/cplusplus-original.svg") },
+  { title: "Java", src: devicon("java/java-original.svg") },
+].map(({ title, src }) => ({
+  title,
+  icon: <img src={src} className="icon" alt={title} loading="lazy" />,
+}));
+
+export default skills;

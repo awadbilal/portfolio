@@ -7,41 +7,274 @@ import SBP4 from "../../locales/images/SBP4.png";
 import SBP5 from "../../locales/images/SBP5.png";
 import SBP6 from "../../locales/images/SBP6.png";
 import SBP7 from "../../locales/images/SBP7.png";
-import SBPGIF from "../../locales/images/SBPGIF.gif";
+import SBPVideo from "../../locales/videos/SBP.mp4";
 import PORT from "../../locales/images/PORT.png";
-import PORTGIF from "../../locales/images/PORTGIF.gif";
+import PORTVideo from "../../locales/videos/PORT.mp4";
 import LL from "../../locales/images/LL.png";
-import LLGIF from "../../locales/images/LLGIF.gif";
+import LLVideo from "../../locales/videos/LL.mp4";
 import Microfon from "../../locales/images/Microfon.png";
-import MicrofonGIF from "../../locales/images/MicrofonGIF.gif";
+import MicrofonVideo from "../../locales/videos/Microfon.mp4";
 import LLD from "../../locales/images/LLDD.png";
 import LLL from "../../locales/images/LLDL.png";
-import LLDGIF from "../../locales/images/LLDGIF.gif";
+import LLDVideo from "../../locales/videos/LLD.mp4";
 import SS from "../../locales/images/SS.png";
-import SSGIF from "../../locales/images/SSGIF.gif";
+import SSVideo from "../../locales/videos/SS.mp4";
 import BAP from "../../locales/images/BAP.png";
-import BAPGIF from "../../locales/images/BAPGIF.gif";
+import BAPVideo from "../../locales/videos/BAP.mp4";
 import PRM from "../../locales/images/prm.png";
-import PRMGIF from "../../locales/images/PRMGIF.gif";
+import PRMVideo from "../../locales/videos/PRM.mp4";
 import IMDBA from "../../locales/images/imdba.png";
-import IMDBAGIF from "../../locales/images/IMDBAGIF.gif";
+import IMDBAVideo from "../../locales/videos/IMDBA.mp4";
 import ML from "../../locales/images/ML.png";
-import MLGIF from "../../locales/images/MLGGIF.gif";
+import MLVideo from "../../locales/videos/ML.mp4";
 import BS from "../../locales/images/BS.png";
-import BSGIF from "../../locales/images/BSGIF.gif";
+import BSVideo from "../../locales/videos/BS.mp4";
 import WOD from "../../locales/images/WOD.png";
 import WOD1 from "../../locales/images/WOD1.png";
 import WOD2 from "../../locales/images/WOD2.png";
 import WOD3 from "../../locales/images/WOD3.png";
 import WOD4 from "../../locales/images/WOD4.png";
-import WODGIF from "../../locales/images/WODGIF.gif";
+import WODVideo from "../../locales/videos/WOD.mp4";
 import WOV from "../../locales/images/WOV.png";
 import WOK from "../../locales/images/WOK.png";
+// UPayments: the name without a number is the card thumbnail, numbered ones are shown on the project page.
+import UPDASH from "../../locales/images/UPDASH.png";
+import UPDASH1 from "../../locales/images/UPDASH1.png";
+import UPDASH2 from "../../locales/images/UPDASH2.png";
+import UPDASH3 from "../../locales/images/UPDASH3.png";
+import UPDASH4 from "../../locales/images/UPDASH4.png";
+import UPSTORE from "../../locales/images/UPSTORE.png";
+import UPSTORE1 from "../../locales/images/UPSTORE1.jpg";
+import UPSTORE2 from "../../locales/images/UPSTORE2.jpg";
+import UPUINVOICE from "../../locales/images/UPUINVOICE.png";
+import UPCHECKOUT from "../../locales/images/UPCHECKOUT.png";
+import UPCHECKOUT1 from "../../locales/images/UPCHECKOUT1.png";
+import UPMFA from "../../locales/images/UPMFA.png";
+import UPMFA1 from "../../locales/images/UPMFA1.png";
+import UPMFA2 from "../../locales/images/UPMFA2.png";
+import UINTERFACE from "../../locales/images/UINTERFACE.jpg";
 
+// The first 3 entries are shown on the home page as "Featured Works".
 const workList = [
   {
-    title: 'WesterOps: Shift-Wallet DO-QI',
+    title: 'UPayments: Merchant Dashboard',
     date: 'Present',
+    languages: "Next.js / React / TypeScript / Tailwind CSS / NextAuth",
+    image: UPDASH,
+    description: "The UPayments Merchant Dashboard (my.upayments.com) is the single place where thousands of merchants in Kuwait run their business: one account for invoices and payment links, online stores, the payment gateway, and POS devices. As Front-End Team Lead at UPayments, I lead the team that builds and maintains it, from architecture, code reviews, and releases to performance, SEO, and security improvements.",
+    functionalities: [
+      "One dashboard for all services (UPay, UStore, UInterface, UPoS)",
+      "Revenue by service and sales analytics",
+      "Invoices and payment links",
+      "Refunds and transaction reports",
+      "Payment methods per service (KNET, cards, Apple Pay, ...)",
+      "Branded payment page settings",
+      "Checkout link management",
+      "Online store orders and catalog management",
+      "Two-factor authentication and security settings",
+      "Arabic and English (RTL) support",
+      "Responsive design for web and mobile",
+    ],
+    technologies: [
+      "Next.js (Pages Router, SSR)",
+      "React & TypeScript",
+      "Tailwind CSS & Headless UI",
+      "NextAuth (sessions and route middleware)",
+      "React Query & Axios",
+      "Formik & Yup",
+      "i18next (Arabic / English, RTL)",
+      "TanStack Table",
+      "Chart.js & ApexCharts",
+      "Firebase Cloud Messaging (web push, replacing OneSignal)",
+      "Google Maps API",
+      "Drag and drop (dnd-kit, react-beautiful-dnd)",
+      "Framer Motion & Swiper",
+      "Freshchat & DocuSign integrations",
+      "Content Security Policy hardening",
+      "Jest, React Testing Library & Cypress",
+      "Storybook",
+      "ESLint, Husky & conventional commits",
+    ],
+    imageGroup: [UPDASH1, UPDASH2, UPDASH3, UPDASH4],
+    video: "",
+    link: 'https://my.upayments.com/auth/login'
+  },
+  {
+    title: 'UPayments: UStore',
+    date: 'Present',
+    languages: "Next.js (App Router) / React / TypeScript / Tailwind CSS",
+    image: UPSTORE,
+    description: "UStore is UPayments' e-commerce platform that lets entrepreneurs and businesses in Kuwait launch their own online store with payments, delivery, and store management built in. Thousands of stores run on it. As Front-End Team Lead, I lead the team that builds and maintains it.",
+    functionalities: [
+      "Ready-made online storefront",
+      "Built-in payments (KNET, Visa, Mastercard, Apple Pay)",
+      "Delivery and pickup options",
+      "Product catalog and categories",
+      "Cart and checkout",
+      "Multi-currency and Arabic / English",
+      "Automatic discounts and discount codes",
+      "Bookings and links page",
+      "Inventory with low-stock alerts",
+      "Store themes (Simple and Pro)",
+      "SEO settings",
+      "Mobile-first responsive design",
+    ],
+    technologies: [
+      "Next.js App Router (SSR)",
+      "React & TypeScript",
+      "Tailwind CSS",
+      "Redux",
+      "NextAuth / Auth.js (JWT sessions, token refresh)",
+      "Single sign-on (SSO) with merchant logins",
+      "Edge middleware for protected pages",
+      "Axios with auth interceptors",
+      "Swiper",
+      "Google Analytics",
+      "Performance and SEO optimization",
+      "Jest & Cypress",
+    ],
+    imageGroup: [UPSTORE1, UPSTORE2],
+    video: "",
+    link: 'https://ustorelink.upayments.com/vpdQZZ5n6E'
+  },
+  {
+    title: 'UPayments: UInvoice',
+    date: 'Present',
+    languages: "Next.js / React / TypeScript / Tailwind CSS",
+    image: UPUINVOICE,
+    description: "UInvoice (UPay) is UPayments' online invoicing service. Merchants create an invoice in seconds, share it as a payment link, and track when it is paid, all from the Merchant Dashboard or the mobile app. I lead the front-end team that builds and maintains the invoicing experience.",
+    functionalities: [
+      "Create invoices with customer details and amount",
+      "Share by SMS, email, or WhatsApp",
+      "Pay by KNET, cards, Apple Pay, Google Pay, Samsung Pay",
+      "Single-use and multi-use payment links",
+      "Scheduled recurring payment links",
+      "Real-time payment status tracking",
+      "Monthly reports and comparisons",
+      "Export and share invoices",
+      "Bulk invoice creation",
+      "Top-up invoices",
+      "Printable invoices",
+    ],
+    technologies: [
+      "Next.js (Pages Router)",
+      "React & TypeScript",
+      "Tailwind CSS & Headless UI",
+      "Formik & Yup",
+      "React Query & Axios",
+      "TanStack Table",
+      "i18next (Arabic / English)",
+      "Day.js & date-fns",
+      "react-to-print (printable invoices)",
+      "Firebase Cloud Messaging (invoice push alerts)",
+      "NextAuth",
+    ],
+    imageGroup: [],
+    video: "",
+    link: 'https://upayments.com/en/upay'
+  },
+  {
+    title: 'UPayments: UCheckout Links',
+    date: 'Present',
+    languages: "Next.js / React / TypeScript / Tailwind CSS",
+    image: UPCHECKOUT,
+    description: "UCheckout Links give every merchant a customizable checkout page behind a short link. Customers open the link, enter the amount, and pay, and the invoice is created automatically. Merchants can brand the page and decide which customer details to collect. My team builds and maintains it.",
+    functionalities: [
+      "Custom short checkout link",
+      "Customer enters the amount and pays",
+      "Invoice created automatically",
+      "Custom header color",
+      "Mandatory, optional, or hidden customer fields",
+      "Custom fields",
+      "Preset amounts and description",
+      "One-click sharing (WhatsApp, Facebook, X)",
+      "QR code for the checkout link",
+    ],
+    technologies: [
+      "Next.js (Pages Router)",
+      "React & TypeScript",
+      "Tailwind CSS",
+      "Formik & Yup (custom fields)",
+      "React Query mutations",
+      "react-color (header color picker)",
+      "react-share (social sharing)",
+      "QR code generation (react-qrcode-logo)",
+      "i18next (Arabic / English)",
+    ],
+    imageGroup: [UPCHECKOUT1],
+    video: "",
+    link: 'https://help.upayments.com/en/support/solutions/articles/150000167541-checkout-page'
+  },
+  {
+    title: 'UPayments: UInterface',
+    date: 'Present',
+    languages: "Next.js / React / TypeScript / Tailwind CSS",
+    image: UINTERFACE,
+    description: "UInterface is the UPayments Payment Gateway user interface: the payment page that customers see when a website or app accepts payments through UPayments APIs or plugins. It works both as a UPayments-hosted checkout and as a white-label payment page with the merchant's own branding. On the merchant side, the API Service section of the dashboard covers API details, multi-vendor accounts, and settlement reports. My team builds and maintains both.",
+    functionalities: [
+      "Hosted and white-label payment page",
+      "KNET, Visa, Mastercard, Apple Pay, Google Pay, Samsung Pay",
+      "Saved cards (MPGS and KNET KFAST)",
+      "Merchant logo and branding",
+      "Multi-currency support",
+      "Multi-merchant payments for marketplaces",
+      "Plugins for Shopify, WooCommerce, Magento, and more",
+      "PCI-DSS Level 1 environment",
+      "API details and getting-started guide in the dashboard",
+      "Multi-vendor and sub-vendor management",
+      "Sub-vendor deposits report",
+    ],
+    technologies: [
+      "Next.js (Pages Router)",
+      "React & TypeScript",
+      "Tailwind CSS",
+      "React Query & Axios",
+      "TanStack Table (vendor and deposit reports)",
+      "Formik & Yup",
+      "i18next (Arabic / English)",
+      "RESTful APIs and webhooks",
+      "Content Security Policy",
+      "CVE monitoring and dependency upgrades",
+    ],
+    imageGroup: [UINTERFACE],
+    video: "",
+    link: 'https://upayments.com/en/uinterface'
+  },
+  {
+    title: 'UPayments: MFA',
+    date: 'Present',
+    languages: "Next.js 15 / React 19 / TypeScript / Tailwind CSS v4",
+    image: UPMFA,
+    description: "Multi-factor authentication for UPayments merchant accounts. After entering their password, merchants confirm a one-time code before they can access the Merchant Dashboard, adding an extra layer of protection to every account. My team builds and maintains it.",
+    functionalities: [
+      "Two-factor authentication on login",
+      "One-time codes by email, WhatsApp, or SMS",
+      "Preferred method in Security Settings",
+      "Active sessions with device and browser details",
+      "Revoke a session or device",
+      "Re-verification for revoked devices",
+    ],
+    technologies: [
+      "Next.js 15 App Router (Turbopack)",
+      "React 19 & TypeScript",
+      "Tailwind CSS v4",
+      "shadcn/ui (Radix UI)",
+      "Sonner toasts & Lucide icons",
+      "next-themes (light / dark)",
+      "input-otp (one-time code input)",
+      "next-intl (Arabic / English routes)",
+      "ua-parser-js (device and session details)",
+      "Next.js middleware",
+      "Axios",
+      "ESLint, Prettier & Husky",
+    ],
+    imageGroup: [UPMFA1, UPMFA2],
+    video: "",
+    link: 'https://help.upayments.com/en/support/solutions/articles/150000209785-how-to-configure-two-factor-authentication-settings'
+  },
+  {
+    title: 'WesterOps: Shift-Wallet DO-QI',
+    date: '12/2024',
     languages: "React / JS / HTML5 / CSS3 / Figma",
     image: WOK,
     description: "DO-QI is an online miniApp platform that will be used in parallel with its parent application Kobil-SuperApp. It provides the ability for its users to link their crypto wallets and followup their cryptocurrency assets along with their NFT collectibles, they can interact, send, and receive various currencies online with a click of a button.",
@@ -73,7 +306,7 @@ const workList = [
       "Figma",
     ],
     imageGroup: [WOK],
-    gif: "",
+    video: "",
     link: 'https://awadbilal.github.io/portfolio/'
   },
   {
@@ -110,7 +343,7 @@ const workList = [
       "Figma",
     ],
     imageGroup: [WOV],
-    gif: "",
+    video: "",
     link: 'https://apps.apple.com/tr/app/vidieats/id1609941652'
   },
   {
@@ -148,7 +381,7 @@ const workList = [
       "Adobe XD"
     ],
     imageGroup: [WOD, WOD1, WOD2, WOD3, WOD4],
-    gif: WODGIF,
+    video: WODVideo,
     link: 'https://www.dongu.com/'
   },
   {
@@ -177,7 +410,6 @@ const workList = [
       "Google Firebase",
       "Google Authentication",
       "Google Storage",
-      "Email JS",
       "SCSS",
       "SASS",
       "React uuid",
@@ -187,7 +419,7 @@ const workList = [
       "React Jest-testing"
     ],
     imageGroup: [SBN],
-    gif: "",
+    video: "",
     link: 'https://awadbilal.github.io/sbn/'
   },
   {
@@ -209,7 +441,7 @@ const workList = [
       "CSS3"
     ],
     imageGroup: [SBP1, SBP2, SBP3, SBP4, SBP5, SBP6, SBP7],
-    gif: SBPGIF,
+    video: SBPVideo,
     link: 'https://www.figma.com/file/Gptl0fjE21bzn0GkAOfvlq/Splash-By-Nour-Shop?node-id=0%3A1'
   },
   {
@@ -221,9 +453,7 @@ const workList = [
     functionalities: [
       "Responsive design",
       "Unique list display",
-      "Contact form",
       "Personalized database",
-      "Controlled forms",
       "Controlled general styling"
     ],
     technologies: [
@@ -235,11 +465,10 @@ const workList = [
       "React DevIcons",
       "React AOS",
       "React I18next",
-      "React Router-dom",
-      "React EmailJs"
+      "React Router-dom"
     ],
     imageGroup: [],
-    gif: PORTGIF,
+    video: PORTVideo,
     link: 'https://awadbilal.github.io/portfolio/'
   },
   {
@@ -274,7 +503,7 @@ const workList = [
       "Under construction"
     ],
     imageGroup: [LLD],
-    gif: LLGIF,
+    video: LLVideo,
     link: 'http://luxurylng.com/'
   },
   {
@@ -316,7 +545,7 @@ const workList = [
       "React Router-dom"
     ],
     imageGroup: [],
-    gif: MicrofonGIF,
+    video: MicrofonVideo,
     link: 'https://microfon.co/'
   },
   {
@@ -338,7 +567,7 @@ const workList = [
       "CSS3"
     ],
     imageGroup: [LLD, LLL],
-    gif: LLDGIF,
+    video: LLDVideo,
     link: 'https://www.figma.com/file/QREJhwEqxuhLPBpC7qqJfz/Luxury-Lingerie?node-id=38%3A13'
   },
   {
@@ -375,7 +604,7 @@ const workList = [
       "React Jest-testing"
     ],
     imageGroup: [],
-    gif: SSGIF,
+    video: SSVideo,
     link: 'https://seasaver.netlify.app/'
   },
   {
@@ -397,11 +626,10 @@ const workList = [
       "React Bootstrap",
       "React Bootstrap-icons",
       "React I18next",
-      "React Router-dom",
-      "React EmailJs"
+      "React Router-dom"
     ],
     imageGroup: [],
-    gif: BAPGIF,
+    video: BAPVideo,
     link: 'https://bilalavvad.netlify.app/'
   },
   {
@@ -430,7 +658,7 @@ const workList = [
       "React Router-dom",
     ],
     imageGroup: [],
-    gif: PRMGIF,
+    video: PRMVideo,
     link: 'https://prm.netlify.app/'
   },
   {
@@ -462,60 +690,60 @@ const workList = [
       "CSS3 / HTML5"
     ],
     imageGroup: [],
-    gif: IMDBAGIF,
+    video: IMDBAVideo,
     link: 'https://imoviedba.netlify.app/'
   },
-  {
-    title: 'MadLibs Game',
-    date: '05/2021',
-    languages: "JS / HTML5 / CSS3",
-    image: ML,
-    description: "Madlibs is a game aimed for children and a task provided by Re:coded trainers, the purpose of the game is to have two identical paragraphs both missing some adjectives, nouns, and verbs to be filled along with a story, in order to play you have to fill the missing the values and complete the story, once completed, you can reset your values and generate the same story but with different actions.",
-    functionalities: [
-      "Responsive design",
-      "Real time changes",
-      "Controlled inputs",
-      "JSON reading and writing",
-      "Document filtering",
-      "Reset button",
-      ],
-    technologies: [
-      "Bootstrap",
-      "Github",
-      "Controlled inputs",
-      "DOM Manipulation",
-      "Flexbox",
-      "Grid layout",
-      "Javascript focused",
-      "CSS3 / HTML5"
-    ],
-    imageGroup: [],
-    gif: MLGIF,
-    link: 'https://madlibsgame.netlify.app/'
-  },
-  {
-    title: 'Bootstrap Mock-up',
-    date: '04/2021',
-    languages: "HTML5 / CSS3",
-    image: BS,
-    description: "After learning the basics of HTML5 and CSS3, our trainers at Re:Coded gave us a task of exploring bootstrap along with creating the mock-up image of what they have given us, the result was this simple layout following semantic rules with no integrations required. It was the beginning of a bigger and brighter journey to come.",
-    functionalities: [
-      "Responsive design",
-      "Grid photo display",
-      "Flexbox controlling",
-      ],
-    technologies: [
-      "Bootstrap",
-      "Github",
-      "Flexbox",
-      "Grid layout",
-      "CSS3 / HTML5 focused",
-      "Semantic rules"
-    ],
-    imageGroup: [],
-    gif: BSGIF,
-    link: 'https://bootstrapcss.netlify.app/'
-  }
+  // {
+  //   title: 'MadLibs Game',
+  //   date: '05/2021',
+  //   languages: "JS / HTML5 / CSS3",
+  //   image: ML,
+  //   description: "Madlibs is a game aimed for children and a task provided by Re:coded trainers, the purpose of the game is to have two identical paragraphs both missing some adjectives, nouns, and verbs to be filled along with a story, in order to play you have to fill the missing the values and complete the story, once completed, you can reset your values and generate the same story but with different actions.",
+  //   functionalities: [
+  //     "Responsive design",
+  //     "Real time changes",
+  //     "Controlled inputs",
+  //     "JSON reading and writing",
+  //     "Document filtering",
+  //     "Reset button",
+  //     ],
+  //   technologies: [
+  //     "Bootstrap",
+  //     "Github",
+  //     "Controlled inputs",
+  //     "DOM Manipulation",
+  //     "Flexbox",
+  //     "Grid layout",
+  //     "Javascript focused",
+  //     "CSS3 / HTML5"
+  //   ],
+  //   imageGroup: [],
+  //   video: MLVideo,
+  //   link: 'https://madlibsgame.netlify.app/'
+  // },
+  // {
+  //   title: 'Bootstrap Mock-up',
+  //   date: '04/2021',
+  //   languages: "HTML5 / CSS3",
+  //   image: BS,
+  //   description: "After learning the basics of HTML5 and CSS3, our trainers at Re:Coded gave us a task of exploring bootstrap along with creating the mock-up image of what they have given us, the result was this simple layout following semantic rules with no integrations required. It was the beginning of a bigger and brighter journey to come.",
+  //   functionalities: [
+  //     "Responsive design",
+  //     "Grid photo display",
+  //     "Flexbox controlling",
+  //     ],
+  //   technologies: [
+  //     "Bootstrap",
+  //     "Github",
+  //     "Flexbox",
+  //     "Grid layout",
+  //     "CSS3 / HTML5 focused",
+  //     "Semantic rules"
+  //   ],
+  //   imageGroup: [],
+  //   video: BSVideo,
+  //   link: 'https://bootstrapcss.netlify.app/'
+  // }
 ];
 
 export default workList;

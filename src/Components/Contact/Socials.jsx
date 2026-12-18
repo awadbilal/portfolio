@@ -1,6 +1,5 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
-import { SiGmail } from "react-icons/si";
 import {
   RiInstagramFill,
   RiLinkedinBoxFill,
@@ -16,13 +15,9 @@ function Socials() {
   return (
     <>
       <h4 data-aos="fade-right" data-aos-delay="100" className="mt-4 mb-3">
-        <SiGmail size="2rem" className="icon" />
-        <a
-          href="mailto:awadbilal99@gmail.com"
-          rel="noreferrer"
-          className="underline"
-        >
-          {t("contact.mail")}
+        <RiPhoneFill size="2rem" className="icon flip" />
+        <a href="tel:+96599717312" rel="noreferrer" className="underline">
+          {t("contact.phoneKw")}
         </a>
       </h4>
       <h4 data-aos="fade-right" data-aos-delay="200" className="mb-3">

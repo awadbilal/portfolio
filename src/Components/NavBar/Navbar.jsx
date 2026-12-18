@@ -36,10 +36,14 @@ function NavBar() {
               </Nav.Link>
               <NavDropdown.Divider />
               <Nav.Link eventKey={3}>
-                <Link to="/education" className={"underline" + (url === "/education" ?" active" : "")}>{t("nav.education")}</Link>
+                <Link to="/experience" className={"underline" + (url === "/experience" ?" active" : "")}>{t("nav.experience")}</Link>
               </Nav.Link>
               <NavDropdown.Divider />
               <Nav.Link eventKey={4}>
+                <Link to="/education" className={"underline" + (url === "/education" ?" active" : "")}>{t("nav.education")}</Link>
+              </Nav.Link>
+              <NavDropdown.Divider />
+              <Nav.Link eventKey={5}>
                 <Link to="/contact" className={"underline" + (url === "/contact" ?" active" : "")}>{t("nav.contact")}</Link>
               </Nav.Link>
             </Nav>
